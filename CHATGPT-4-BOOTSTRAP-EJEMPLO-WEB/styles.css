@@ -1,0 +1,383 @@
+/* =========================
+   VARIABLES
+========================= */
+
+:root {
+
+    --color-principal: #c0392b;
+    --color-secundario: #f39c12;
+    --color-oscuro: #1f1f1f;
+    --color-claro: #df2e69;
+    --color-texto: #2c2c2c;
+
+}
+
+/* =========================
+   BODY
+========================= */
+
+body {
+
+    background-color: var(--color-claro);
+
+    color: var(--color-texto);
+
+    font-family: Arial, sans-serif;
+
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+
+    background-color: var(--color-oscuro);
+
+    padding: 15px 0;
+
+    transition: 0.3s;
+
+}
+
+.navbar-brand {
+
+    color: var(--color-secundario) !important;
+
+    font-size: 1.8rem;
+
+    font-weight: bold;
+
+}
+
+.nav-link {
+
+    color: rgb(93, 30, 196) !important;
+
+    margin-left: 15px;
+
+}
+
+.nav-link:hover {
+
+    color: var(--color-secundario) !important;
+
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+
+    height: 100vh;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.7),
+            rgba(0,0,0,0.7)
+        ),
+        url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1400&auto=format&fit=crop");
+
+    background-size: cover;
+
+    background-position: center;
+
+}
+
+/* =========================
+   BOTONES
+========================= */
+
+.btn-primary {
+
+    background-color: var(--color-principal) !important;
+
+    border: none !important;
+
+}
+
+.btn-primary:hover {
+
+    background-color: #962d22 !important;
+
+}
+
+.btn-warning {
+
+    background-color: var(--color-secundario) !important;
+
+    border: none !important;
+
+    color: rgb(45, 204, 164) !important;
+
+}
+
+/* =========================
+   TITULOS
+========================= */
+
+h2 {
+
+    color: var(--color-principal);
+
+    font-weight: bold;
+
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.card {
+
+    border: none;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    transition: 0.4s;
+
+}
+
+.card:hover {
+
+    transform: translateY(-10px);
+
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+
+}
+
+.card img {
+
+    height: 250px;
+
+    object-fit: cover;
+
+}
+
+.card-title {
+
+    color: var(--color-principal);
+
+    font-weight: bold;
+
+}
+
+/* =========================
+   FORMULARIOS
+========================= */
+
+.form-control {
+
+    border-radius: 10px;
+
+    padding: 12px;
+
+}
+
+.form-control:focus {
+
+    box-shadow: 0 0 10px rgba(192,57,43,0.3);
+
+    border-color: var(--color-principal);
+
+}
+
+/* =========================
+   INFO CONTACTO
+========================= */
+
+.info-contacto {
+
+    padding: 20px;
+
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+
+    background-color: var(--color-oscuro);
+
+    color: rgb(202, 41, 41);
+
+    padding: 20px 0;
+
+}
+
+/* =========================
+   WHATSAPP
+========================= */
+
+.whatsapp {
+
+    position: fixed;
+
+    bottom: 20px;
+
+    right: 20px;
+
+    width: 65px;
+
+    height: 65px;
+
+    background-color: #25d366;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: rgb(0, 0, 0);
+
+    text-decoration: none;
+
+    font-size: 30px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+
+    transition: 0.3s;
+
+}
+
+.whatsapp:hover {
+
+    transform: scale(1.1);
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .hero h1 {
+
+        font-size: 2.5rem;
+
+    }
+
+}
+/* =========================
+   LOGO Y MARCA
+========================= */
+
+.logo-container {
+
+    text-align: center;
+
+    padding: 20px;
+
+}
+
+.logo {
+
+    font-size: 3rem;
+
+    font-weight: bold;
+
+    color: #f39c12;
+
+    text-transform: uppercase;
+
+    letter-spacing: 2px;
+
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+
+}
+
+.slogan {
+
+    font-size: 1.2rem;
+
+    color: #e20909;
+
+    margin-top: 10px;
+
+    font-style: italic;
+
+}
+/* =========================
+   FONDO GENERAL DE LA WEB
+========================= */
+
+body {
+
+    /* COLOR DE FONDO */
+
+    background: linear-gradient(
+        135deg,
+        #1f1f1f,
+        #2c3e50,
+        #c0392b
+    );
+
+    min-height: 100vh;
+
+    color: rgb(21, 204, 174);
+
+    font-family: Arial, sans-serif;
+
+    margin: 0;
+    padding: 0;
+
+}
+
+/* =========================
+   HERO PRINCIPAL
+========================= */
+
+.hero {
+
+    height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.6),
+            rgba(0,0,0,0.6)
+        ),
+        url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1400&auto=format&fit=crop");
+
+    background-size: cover;
+
+    background-position: center;
+
+}
+
+/* =========================
+   EFECTO DE SECCIONES
+========================= */
+
+section {
+
+    backdrop-filter: blur(5px);
+
+}
+
+/* =========================
+   TARJETAS
+========================= */
+
+.card {
+
+    background-color: rgba(218, 30, 30, 0.95);
+
+    color: #2c2c2c;
+
+}
